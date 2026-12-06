@@ -51,7 +51,7 @@ npm install
 3. Запустите приложение
 
 ```bash
-npm run start
+npm run dev
 ```
 
 ## 🌐Ссылки
