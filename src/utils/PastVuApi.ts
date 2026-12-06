@@ -38,7 +38,7 @@ class PastVuApi {
       const { file, year, year2, title, regions } = res.result.photo;
 
       return {
-        url: `https://pastvu.com/_p/d/${file}`,
+        url: `https://img.pastvu.com/d/${file}`,
         year: Math.round((year + year2) / 2),
         title,
         region: regions
@@ -88,7 +88,7 @@ class PastVuApi {
 }
 
 const pastVuApi = new PastVuApi(
-  'https://pastvu.com/api2?method=photo.giveForPage'
+  'https://api.pastvu.com/api2?method=photo.giveForPage'
 );
 
 export default pastVuApi;
